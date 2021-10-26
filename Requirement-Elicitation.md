@@ -31,4 +31,8 @@
 * Is there a recommended age limitation?
 
 # Personas
-- 
+## Nafiye, 50
+Nafiye is a 50-year-old housewife living in Hatay which is one of the famous cities of Turkey with its gastronomy. Nafiye, who has a lot of free time after her children left home for university education, wants to share her knowledge on cooking with people. Firstly, she started teaching how to make homemade manti, stuffed meatballs, jam, and pickle to her friends and neighbors. Although she used to like this hobby in the beginning, she started not to be satisfied with it over time and planned to expand her audience. She knew that she cooks well and loves to meet new people. Considering these, she decided to organize kitchen workshops for tourists visiting Hatay. She used this platform to reach people miles away. Together with those who attend the workshop on the platform, she prepares local dishes in her own workshop. 
+
+##Joey, 34
+Joey is an actor who plays the doctor Drake Ramoray in the TV Show Days of Our Lives. He is living in New York City and has Italian origins. He wants to get together with the young talents from different age groups who want to become actors/actresses and provide his acting classes for free. He also loves eating pizza and is interested in get-together activities around Central Park.
