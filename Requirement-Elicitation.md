@@ -36,3 +36,31 @@ Nafiye is a 50-year-old housewife living in Hatay which is one of the famous cit
 
 ## Joey, 34
 Joey is an actor who plays the doctor Drake Ramoray in the TV Show Days of Our Lives. He is living in New York City and has Italian origins. He wants to get together with the young talents from different age groups who want to become actors/actresses and provide his acting classes for free. He also loves eating pizza and is interested in get-together activities around Central Park.
+
+# Final Requirements
+* A user should sign-up via a form before using the platform.
+* The signup form should include name, e-mail, and password areas.
+* A verification link should be sent to the user's e-mail before logging in.
+* A login page should appear before signing into the platform.
+* A user profile should at least include name, age, list of offerings, bio areas.
+* A user should have 5 hours of credit to get services in the beginning.
+* One-hour service provided will add one hour to spend to the total budget of the user and vice versa.
+* A user should be able to create a new service via clicking the "create service button"
+* A service provider should be able to accept or reject approvals
+* Create service function should include the caption, description, start-end time, number of attendees, location, and credits information.
+* The organizer should admit attendance requests.
+* The system should stop collecting requests when a session gets full.
+* A search bar should exist to search services.
+* Services should be tagged for an easy search mechanism.
+* There should be a separate page to write down requested but not found services.
+* If someone starts to provide a requested service, the item should be removed from the "requested services" page.
+* An "events" page should exist to create events for getting together with community members.
+* A "create event" button should appear under the "events" page to create an event.
+* Create event-form should include caption, description, time, place information.
+* Users should be able to follow each other via a follow button.
+* There should be a block option to block users who do not respect community rules.
+* There should be a timeline page to follow the activities of users followed.
+* Credits should be decreased only after the session is completed.
+* There will be a compulsory questionnaire at the end of each session to answer 2 questions: Is the session carried out? and is that beneficial?
+* There should be a notification system to alert users when someone wants to join their events, or someone cancels events.
+
